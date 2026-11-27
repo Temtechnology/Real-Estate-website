@@ -1,7 +1,14 @@
 import type { AgencyService, PropertyListing, WhyChoosePillar } from '../types/property';
+import heroVillaImg from '../assets/images/hero_lagos_villa_1795747220573.jpg';
+import ikoyiDuplexImg from '../assets/images/prop_ikoyi_duplex_1795747220903.jpg';
+import viPenthouseImg from '../assets/images/prop_vi_penthouse_1795747221799.jpg';
+import lekkiTerraceImg from '../assets/images/prop_lekki_terrace_1795747221501.jpg';
+import ekoAtlanticAptImg from '../assets/images/prop_eko_atlantic_apt_1795747222859.jpg';
+import ikejaGraVillaImg from '../assets/images/prop_ikeja_gra_villa_1795747223502.jpg';
+import oniruShortletImg from '../assets/images/prop_oniru_shortlet_1795747223462.jpg';
 
-export const HERO_IMAGE_URL = '/src/assets/images/hero_lagos_villa_1795747220573.jpg';
-export const ABOUT_IMAGE_URL = '/src/assets/images/prop_vi_penthouse_1795747221799.jpg';
+export const HERO_IMAGE_URL = heroVillaImg;
+export const ABOUT_IMAGE_URL = viPenthouseImg;
 
 export const WHATSAPP_BASE_URL = 'https://wa.me/2348000000000';
 
@@ -39,7 +46,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 5,
     bathrooms: 5,
     areaLabel: '620 sqm plot',
-    imageUrl: '/src/assets/images/prop_ikoyi_duplex_1795747220903.jpg',
+    imageUrl: ikoyiDuplexImg,
     imageAlt: 'Contemporary white and travertine five-bedroom detached duplex in Old Ikoyi, Lagos',
     summary:
       'Illustrative concept listing featuring double-height living areas, recessed balconies, private staff quarters, and paved compound parking in a serene residential enclave.',
@@ -61,7 +68,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 4,
     bathrooms: 4,
     areaLabel: '340 sqm',
-    imageUrl: '/src/assets/images/prop_lekki_terrace_1795747221501.jpg',
+    imageUrl: lekkiTerraceImg,
     imageAlt: 'Contemporary sand-toned terrace residences with bronze privacy screens in Lekki Phase 1, Lagos',
     summary:
       'Illustrative concept townhouse offering private balconies, dedicated forecourt parking, and contemporary finishes positioned near key Lekki commercial corridors.',
@@ -84,7 +91,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 3,
     bathrooms: 3,
     areaLabel: '285 sqm',
-    imageUrl: '/src/assets/images/prop_eko_atlantic_apt_1795747222859.jpg',
+    imageUrl: ekoAtlanticAptImg,
     imageAlt: 'High-ceiling modern luxury apartment living room overlooking the Atlantic ocean in Eko Atlantic City',
     summary:
       'Illustrative rental residence designed with double-volume coastal glazing, warm oak paneling, and open-plan dining overlooking the Atlantic skyline.',
@@ -107,7 +114,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 5,
     bathrooms: 5,
     areaLabel: '540 sqm',
-    imageUrl: '/src/assets/images/prop_ikeja_gra_villa_1795747223502.jpg',
+    imageUrl: ikejaGraVillaImg,
     imageAlt: 'Executive detached garden villa in Ikeja GRA, Lagos with manicured lawn and dark bronze accents',
     summary:
       'Illustrative executive rental offering manicured lawns, private garage access, and convenient proximity to Murtala Muhammed International Airport and mainland business districts.',
@@ -130,7 +137,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 3,
     bathrooms: 3,
     areaLabel: '260 sqm',
-    imageUrl: '/src/assets/images/prop_vi_penthouse_1795747221799.jpg',
+    imageUrl: viPenthouseImg,
     imageAlt: 'Luxury penthouse living space opening onto a landscaped ocean-view terrace in Victoria Island, Lagos',
     summary:
       'Illustrative short-stay penthouse concept featuring a wrap-around landscaped terrace, limestone floors, and seamless access to Victoria Island dining and corporate hubs.',
@@ -153,7 +160,7 @@ export const ILLUSTRATIVE_PROPERTIES: PropertyListing[] = [
     bedrooms: 2,
     bathrooms: 2,
     areaLabel: '145 sqm',
-    imageUrl: '/src/assets/images/prop_oniru_shortlet_1795747223462.jpg',
+    imageUrl: oniruShortletImg,
     imageAlt: 'Warm sunlit boutique serviced shortlet bedroom and lounge suite in Oniru, Lagos',
     summary:
       'Illustrative serviced apartment tailored for business travellers and diaspora visitors seeking calm, turnkey accommodation close to Oniru and Lekki.',
